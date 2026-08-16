@@ -1,0 +1,131 @@
+{
+  "plots": [
+    {
+      "file": "./Input/Perf_VTrack_START - Perf_VTrack_START_RT32.csv",
+      "size": [16, 2],
+      "draw_arrows": true,
+      "category_heading": "Type",
+      "category_label_offset": 2,
+      "arrow_ypos": 0.55,
+      "x_label_ha": "right",
+      "x_rotation": 45,
+      "x_category": "Applications",
+      "y_categories": ["START", "VTrack"],
+      "y_label": "Normalized IPC",
+      "additional_label": "$T_{\\mathsf{RH}}=32$",
+      "additional_label_position": [0.91, 1.07],
+      "output": "./Output/Perf_VTrack_START_RT32",
+      "ymin": 0.7,
+      "ymax": 1
+    },
+
+    {
+      "file": "./Input/Perf_VTrack_START - Perf_VTrack_START_RT64.csv",
+      "size": [16, 2],
+      "draw_arrows": true,
+      "category_heading": "Type",
+      "category_label_offset": 2,
+      "arrow_ypos": 0.55,
+      "x_label_ha": "right",
+      "x_rotation": 45,
+      "x_category": "Applications",
+      "y_categories": ["START", "VTrack"],
+      "y_label": "Normalized IPC",
+      "additional_label": "$T_{\\mathsf{RH}}=64$",
+      "additional_label_position": [0.91, 1.07],
+      "output": "./Output/Perf_VTrack_START_RT64",
+      "ymin": 0.7,
+      "ymax": 1
+    },
+
+    {
+      "file": "./Input/Perf_VTrack_START - Perf_VTrack_START_RT128.csv",
+      "size": [16, 2],
+      "draw_arrows": true,
+      "category_heading": "Type",
+      "category_label_offset": 2,
+      "arrow_ypos": 0.55,
+      "x_label_ha": "right",
+      "x_rotation": 45,
+      "x_category": "Applications",
+      "y_categories": ["START", "VTrack"],
+      "y_label": "Normalized IPC",
+      "additional_label": "$T_{\\mathsf{RH}}=128$",
+      "additional_label_position": [0.91, 1.07],
+      "output": "./Output/Perf_VTrack_START_RT128",
+      "ymin": 0.7,
+      "ymax": 1.01
+    },
+
+    {
+      "file": "./Input/Perf_VTrack_START - Perf_Ideal_Mean.csv",
+      "x_category": "Threshold",
+      "y_categories": ["Ideal ATrack", "Ideal VTrack"],
+      "y_label": "Normalized IPC",
+      "x_label": "Rowhammer Threshold ($T_{\\mathsf{RH}}$)",
+      "output": "./Output/Perf_Ideal_Mean",
+      "ymin": 0.7,
+      "ymax": 1
+    },
+
+    {
+      "file": "./Input/Perf_VTrack_START - Perf_Ideal_Mean.csv",
+      "x_category": "Threshold",
+      "y_categories": ["Ideal ATrack", "Ideal VTrack"],
+      "y_label": "Normalized IPC",
+      "x_label": "Rowhammer Threshold ($T_{\\mathsf{RH}}$)",
+      "output": "./Output/Perf_Ideal_Mean",
+      "ymin": 0.7,
+      "ymax": 1
+    },
+
+    {
+      "file": "./Input/Perf_VTrack_START - Perf_Real_Mean.csv",
+      "x_category": "TH",
+      "y_categories": ["START", "VTrack"],
+      "y_label": "Normalized IPC",
+      "x_label": "Rowhammer Threshold ($T_{\\mathsf{RH}}$)",
+      "output": "./Output/Perf_Real_Mean",
+      "ymin": 0.7,
+      "ymax": 1
+    },
+
+    {
+      "file": "./Input/Perf_VTrack_START - Energy_Real_Mean.csv",
+      "x_category": "TH",
+      "y_categories": ["START", "VTrack"],
+      "y_label": "Normalized Energy",
+      "x_label": "Rowhammer Threshold ($T_{\\mathsf{RH}}$)",
+      "output": "./Output/Energy_Real_Mean",
+      "ymin": 0.7,
+      "ymax": 1.12
+    },
+
+    {
+      "file": "./Input/Perf_VTrack_START - Perf_512GBmm_Mean.csv",
+      "x_category": "TH",
+      "y_categories": ["START", "VTrack"],
+      "y_label": "Normalized IPC",
+      "x_label": "Rowhammer Threshold ($T_{\\mathsf{RH}}$)",
+      "output": "./Output/Perf_512GBmm_Mean",
+      "ymin": 0.7,
+      "ymax": 1
+    },
+
+    {
+      "file": "./Input/Perf_VTrack_START - Perf_BR2_Mean.csv",
+      "draw_arrows": true,
+      "category_heading": "Delta",
+      "category_prefix": "$\\delta=$",
+      "category_label_offset": 1,
+      "arrow_ypos": 0.67,
+      "x_category": "TH",
+      "x_prefix": "$T_{\\mathsf{RH}}=$",
+      "y_categories": ["START", "VTrack"],
+      "y_label": "Normalized IPC",
+      "output": "./Output/Perf_BR2_Mean",
+      "ymin": 0.7,
+      "ymax": 1
+    }
+  ]
+}
